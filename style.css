@@ -1,0 +1,122 @@
+body {background-color: #ddf1f7;}
+
+.container {
+  margin: 0 auto;
+  max-width: 1000px;
+  flex-wrap: nowrap;
+}
+
+@font-face {
+    font-family: 'Bobby';
+    src: url('BobbyJones.woff2') format('truetype');
+}
+
+h1 {
+    font-family: 'Bobby', sans-serif;
+    color: #ddf1f7;
+    text-align: center;
+    font-size: 55px;
+    margin-top: 10px;
+    background-color: #75a8d1;
+    position: sticky;
+    top: 0;
+}
+h2 {
+    font-family: 'Bobby', sans-serif;
+    color: #ddf1f7;
+    font-size: 58px;
+    margin-left: 250px;
+    margin-top: 50px;
+    position: absolute;
+    z-index: 1;
+}
+p {
+    font-family: 'Helvetica', sans-serif;
+    color: #ddf1f7;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+}
+ .rectangleleft {
+    width: 400px;
+    height: 500px;
+    background-color: #75a8d1;
+    margin-left: 180px;
+    margin-top: 30px;
+    border-radius: 40px;
+    position: absolute;
+}
+.img1 {
+    width: 300px;
+    margin-left: 230px;
+    margin-top: 220px;
+    position: absolute;
+}
+.p2 {
+    font-family: 'Helvetica', sans-serif;
+    color: #ddf1f7;       
+    text-align: center;
+    font-size: 16px;
+    margin-top: 140px;
+    position: absolute;
+    z-index: 1;
+    margin-left: 230px;
+    max-width: 300px;
+}
+
+
+
+.h22 {
+    font-family: 'Bobby', sans-serif;
+    color: #ddf1f7;
+    font-size: 58px;
+    margin-left: 700px;
+    margin-top: 50px;
+    position: absolute;
+    z-index: 1;
+}
+    .rectangleright {
+        width: 500px;
+        height: 250px;
+        background-color: #D993B4;
+        margin-left: 650px;
+        margin-top: 30px;
+        border-radius: 40px;
+        position: absolute;
+    }
+    .img2 {
+        width: 200px;
+        margin-left: 930px;
+        margin-top: 60px;
+        position: absolute;
+    }
+    .p3 {
+        font-family: 'Helvetica', sans-serif;
+        color: #ddf1f7;       
+        text-align: center;
+        font-size: 16px;
+        margin-top: 140px;
+        position: absolute;
+        z-index: 1;
+        margin-left: 690px;
+        max-width: 200px;
+    }
+
+.rectanglebottom {
+    width: 300px;
+    height: 100px;
+    background-color: #93cf8c;
+    margin-top: 400px;
+    margin-left: 800px;
+    border-radius: 40px;
+    position: absolute;
+}
+.h23 {
+    font-family: 'Bobby', sans-serif;
+    color: #ddf1f7;
+    font-size: 58px;
+    margin-left: 860px;
+    margin-top: 410px;
+    position: absolute;
+    z-index: 1;
+}
